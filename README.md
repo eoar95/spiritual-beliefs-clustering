@@ -119,9 +119,9 @@ pip install -r requirements.txt
 
 ## Author
 
-**Edgar** — Operations Analytics & Business Performance  
+**Edgar Ayala** — Operations Analytics & Business Performance  
 Master's in Business Intelligence Analytics — Pontificia Universidad Javeriana (2026)  
-[LinkedIn](https://www.linkedin.com/in/tu-perfil)
+[LinkedIn](https://www.linkedin.com/in/eoar95/)
 
 ---
 
